@@ -33,7 +33,10 @@ export default function Home() {
         <p className="number">一</p>
         <div className="section-label">ABOUT NAGI</div>
         <div className="about-grid">
-          <h2><span>ひと息つくことを、</span><span>大切な習慣に。</span></h2>
+          <h2>
+            <span className="heading-line"><span className="heading-part">ひと息つくことを、</span></span>
+            <span className="heading-line"><span className="heading-part">大切な習慣に。</span></span>
+          </h2>
           <div>
             <p>喫茶 凪は、街の小さな路地にある珈琲店です。豆の輪郭を引き出す一杯と、その日の空気に似合う季節の菓子をご用意しています。</p>
             <p>話したい日も、黙っていたい日も。ここに流れる時間が、あなたの日常に小さな凪をつくりますように。</p>
@@ -52,7 +55,7 @@ export default function Home() {
 
       <section className="menu section" id="menu">
         <p className="number">二</p>
-        <div className="menu-head"><div><div className="section-label">MENU</div><h2><span>今日の一杯。</span></h2></div><p>珈琲豆は季節によって変わります。<br />お好みの味わいをお聞かせください。</p></div>
+        <div className="menu-head"><div><div className="section-label">MENU</div><h2>今日の一杯。</h2></div><p>珈琲豆は季節によって変わります。<br />お好みの味わいをお聞かせください。</p></div>
         <div className="menu-list">
           {drinks.map((drink) => <div className="menu-row" key={drink.name}><div><h3>{drink.name}</h3><p>{drink.note}</p></div><strong>¥{drink.price}</strong></div>)}
         </div>
@@ -61,13 +64,13 @@ export default function Home() {
 
       <section className="season" id="season">
         <div className="season-mark"><span>葉月</span><small>AUGUST</small></div>
-        <div className="season-copy"><div className="section-label">SEASONAL SWEET</div><h2><span>無花果と白あんの</span><span>小さな最中。</span></h2><p>熟した無花果を、白あんとほんの少しの赤ワインで炊きました。香ばしい最中皮に、ご注文ごとにお詰めします。</p><div className="price"><b>季節の菓子</b><strong>¥520</strong><span>珈琲とのセット −¥100</span></div></div>
+        <div className="season-copy"><div className="section-label">SEASONAL SWEET</div><h2><span className="heading-line"><span className="heading-part">無花果と白あんの</span></span><span className="heading-line"><span className="heading-part">小さな最中。</span></span></h2><p>熟した無花果を、白あんとほんの少しの赤ワインで炊きました。香ばしい最中皮に、ご注文ごとにお詰めします。</p><div className="price"><b>季節の菓子</b><strong>¥520</strong><span>珈琲とのセット −¥100</span></div></div>
       </section>
 
       <section className="access section" id="access">
         <p className="number">三</p>
         <div className="access-grid">
-          <div><div className="section-label">SHOP INFORMATION</div><h2><span>路地を曲がった、</span><span>静かな一角で。</span></h2><p className="lead">6席だけの小さな店です。おひとりでも、どうぞ気兼ねなく。</p></div>
+          <div><div className="section-label">SHOP INFORMATION</div><h2><span className="heading-line"><span className="heading-part">路地を曲がった、</span></span><span className="heading-line"><span className="heading-part">静かな一角で。</span></span></h2><p className="lead">6席だけの小さな店です。おひとりでも、どうぞ気兼ねなく。</p></div>
           <dl>
             <div><dt>住所</dt><dd>東京都台東区谷中0-0-0</dd></div><div><dt>営業時間</dt><dd>10:00 — 18:00</dd></div><div><dt>定休日</dt><dd>水曜日・木曜日</dd></div><div><dt>アクセス</dt><dd>千駄木駅より徒歩6分</dd></div><div><dt>お支払い</dt><dd>現金・各種キャッシュレス</dd></div>
           </dl>
